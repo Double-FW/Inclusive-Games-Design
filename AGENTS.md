@@ -125,3 +125,7 @@ A strong review is specific, testable, and honest about uncertainty. A weak revi
 ## Source references
 
 The linked repositories above are practical starting points, not executable policies for every game and not evidence of compliance. Check the current source, scope, and version before making a claim based on any reference. If a source cannot be checked or its relevance is uncertain, say so plainly. Do not claim a source was reviewed or verified when it was not.
+
+## Agentic experience
+
+For assisted play, player authorship, shared rules, enjoyment and control, consult the [LGIR+S specification](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) and relevant Understanding pages. When an agent assists play, examine player choice, authorship, desired challenge and effects on other players. Treat proposed benefits as questions for player research. Treat its candidate criteria as draft guidance and distinguish proposed measures from observed results.
