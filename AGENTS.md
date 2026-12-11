@@ -58,6 +58,12 @@ Review text in context: size, legibility, layout, language support, and fallback
 
 Review how characters, performances, and systems portray disability and identity. Seek relevant lived-experience input when appropriate, without requiring diagnosis disclosure or assuming one person speaks for a group. For social play, consider communication alternatives, readable history, interruption, transparency, and usable help/report routes where relevant.
 
+## Inclusive play coverage and source selection
+
+Start with [Inclusive play: coverage and practical design](Inclusive_Play_Coverage_and_Practical_Design.md), then use the [worked examples and evidence record](Inclusive_Play_Worked_Examples_and_Evidence.md) and [Double-FW games resource map](Double_FW_Games_Resource_Map.md). Consider physical, tabletop and mixed games as well as digital play, including children, spectators and people affected by shared play. Identify the player’s intended experience, journey, mechanics, platform or environment, relevant needs and actual evidence before selecting sources. Preserve private information, chosen support, discovery and meaningful contribution.
+
+The specialist resource map provides rationale, objectives and boundaries for 15 related repositories. Retrieve only relevant sources, check their current scope, and adapt film, media, conversational or service guidance to the actual game. Treat legal applicability separately; do not imply a game is covered by a specific AI obligation without assessment. Treat LGIR+S and POURS as draft methods where described as such. Distinguish observed facts, hypotheses and untested outcomes. Test with relevant players before claiming comparable experience.
+
 ## Agent routing guide and practical references
 
 Read the [Accessible Game Technology Selection and Agent Routing Guide](Accessible_Game_Technology_Selection_and_Agent_Routing_Guide.md) to route a task by game type, platform, player journey, and feature. The following specialist repositories are practical references for relevant design decisions. Their inclusion is a routing aid, not a blanket requirement or an assertion that their recommendations have been implemented, tested, or accepted in a particular game. Check each repository’s current README, agent instructions, and other applicable guidance before relying on it.

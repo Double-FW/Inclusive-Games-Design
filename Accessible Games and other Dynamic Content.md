@@ -138,8 +138,7 @@ engagement.
 -   Instructions must be clear, concise, and repeatable on demand.
 -   Feedback should be immediate and understandable.
 -   Time limits should be adjustable or removable where feasible.
--   Game progression should avoid unnecessary complexity or hidden
-    mechanics.
+-   Avoid unnecessary complexity that blocks play, while preserving intentional mystery, discovery and strategic depth. Test whether different players have comparable opportunities to discover and learn.
 -   Tutorials should allow experimentation without penalty.
 
 ------------------------------------------------------------------------
@@ -157,8 +156,7 @@ and versatile experiences.
 
 **Design Instructions**
 
--   All essential audio information must be available through visual or
-    text alternatives.
+-   Make essential audio information available through suitable alternative routes, such as visual, text or tactile feedback, according to the player and context. Test timing and meaning without assuming one alternative works for everyone.
 -   Subtitles or captions should be provided for spoken content.
 -   Sound effects that communicate gameplay state should have visual
     equivalents.
@@ -190,7 +188,7 @@ adaptable.
     preferences.
 -   Motion should be optional where it is not essential to
     understanding.
--   Static alternatives must be provided for animated content.
+-   Provide suitable alternatives to motion. A static alternative may convey a visual event but may not preserve a playable timing or movement mechanic; test the intended experience with players.
 -   Users should be able to pause or disable motion effects at any time.
 -   Motion should support comprehension rather than decoration alone.
 
@@ -210,8 +208,7 @@ more professional and less intrusive.
 -   Automatically playing motion should be avoided unless essential.
 -   Users must be able to pause, stop, or hide moving content.
 -   Looping content should not continue indefinitely without control.
--   Audio associated with motion must start muted unless explicitly
-    initiated.
+-   Make autoplay and audio controllable from entry. Choose defaults with care: a blanket muted default can prevent access for someone who relies on sound. Provide a usable, safe way to set preferences before exposure.
 -   Motion must not obscure or interfere with primary content.
 
 ------------------------------------------------------------------------
@@ -231,8 +228,7 @@ safety-conscious design builds trust and credibility.
 -   Flashing content should be limited in frequency and visual area.
 -   Alternative non-flashing versions should be provided where flashing
     is integral.
--   Users should be warned and given control if potentially risky
-    effects are unavoidable.
+-   Prevent hazardous flashing and provide a safe route before exposure. Where a residual risk remains, explain it and provide control and an alternative; a warning alone is not protection.
 -   High-contrast repetitive patterns should be used cautiously.
 
 ------------------------------------------------------------------------
@@ -332,7 +328,7 @@ interactions feel stable and reliable.
 
 -   Focus should remain stable when content updates do not change
     context.
--   When context changes, focus must move logically to the new region.
+-   When context changes, manage focus and orientation in a way appropriate to the interaction. Distinguish keyboard or assistive-technology focus from controller navigation, spatial attention and in-game targeting; avoid unexpected moves.
 -   Focus should return to the original trigger when temporary elements
     close.
 -   Users must never become trapped in interface regions.
