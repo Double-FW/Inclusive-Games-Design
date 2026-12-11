@@ -1,7 +1,7 @@
 {
   "source_repository": "Double-FW/Inclusive-Games-Design",
   "destination_dataset": "GarethFW/Inclusive-Games-Design",
-  "dataset_version": "1.1.0",
+  "dataset_version": "1.2.0",
   "files": [
     "AGENTS.md",
     "Accessible Games and other Dynamic Content.md",
@@ -11,7 +11,8 @@
     "Player_Directed_Agentic_Accessibility_Framework_for_Games.md",
     "Inclusive_Play_Coverage_and_Practical_Design.md",
     "Inclusive_Play_Worked_Examples_and_Evidence.md",
-    "Double_FW_Games_Resource_Map.md"
+    "Double_FW_Games_Resource_Map.md",
+    "Inclusive_Game_Purchases_and_Agentic_Support.md"
   ],
   "required_files": [
     "AGENTS.md",
