@@ -56,6 +56,10 @@ Check settings across menus, tutorials, gameplay, minigames, lobbies, cut scenes
 
 Design age-appropriate explanations and controls; consider safeguarding, privacy and the child's own ability to express preferences. Explain the roles of parents, carers and trusted supporters without assuming that support gives authority over every decision. Do not ask for diagnosis to access an option. Assess relevant consent and legal obligations for the actual context.
 
+## Purchasing games and content
+
+Use [Inclusive game purchases and agentic support](Inclusive_Game_Purchases_and_Agentic_Support.md) when the journey includes buying a game, in-game item or purchase through a chatbot. Include pre-purchase accessibility information, price, chosen settings, decision authority, payment handoffs, entitlement, recovery and return to play.
+
 ## Research and evidence
 
 Agree intended outcomes with people affected. Recruit and compensate participants with relevant lived experience; offer accessible materials, scheduling and chosen support. Consider overlapping and changing needs, devices and environments. Ask about enjoyment and belonging as well as completion, choice, effort, time, cost, privacy and contribution. Compare with a named baseline and ask whether that baseline is itself adequate. A satisfaction score cannot cancel an exclusion or safety problem.

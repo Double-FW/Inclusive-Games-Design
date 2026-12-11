@@ -12,6 +12,7 @@ The project contains a reusable design policy in `AGENTS.md`. It helps teams ask
 - [Accessible games and dynamic content](Accessible%20Games%20and%20other%20Dynamic%20Content.md) — sensory, motor and cognitive design, timing and dynamic content.
 - [Technology selection and agent routing](Accessible_Game_Technology_Selection_and_Agent_Routing_Guide.md) — assess technologies and implementation constraints.
 - [Agent execution, evaluation and optimisation](Inclusive_Games_Agent_Execution_Evaluation_and_Optimisation_Guide.md) — mechanic contracts, evidence and iteration.
+- [Inclusive game purchases and agentic support](Inclusive_Game_Purchases_and_Agentic_Support.md) — game stores, in-game and chatbot purchases, accessibility preferences and recovery.
 - [Player-directed agentic accessibility](Player_Directed_Agentic_Accessibility_Framework_for_Games.md) — player agency, shared rules and optional assistance.
 - [AGENTS.md](AGENTS.md) — guidance for contributors and AI assistants.
 
