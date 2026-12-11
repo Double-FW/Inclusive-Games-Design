@@ -64,6 +64,12 @@ Start with [Inclusive play: coverage and practical design](Inclusive_Play_Covera
 
 The specialist resource map provides rationale, objectives and boundaries for 15 related repositories. Retrieve only relevant sources, check their current scope, and adapt film, media, conversational or service guidance to the actual game. Treat legal applicability separately; do not imply a game is covered by a specific AI obligation without assessment. Treat LGIR+S and POURS as draft methods where described as such. Distinguish observed facts, hypotheses and untested outcomes. Test with relevant players before claiming comparable experience.
 
+## Game stores and purchase assistance
+
+For game or platform stores, in-game purchases and chatbot-led buying, use [Inclusive game purchases and agentic support](Inclusive_Game_Purchases_and_Agentic_Support.md). Start with the player's goal, real authority and supported input and output. Distinguish a game or platform accessibility setting from permission or technical capability to read or share it with a different store, payment provider or agent. Preserve choices where supported; otherwise explain the limitation, allow an accessible preference or alternative route and protect privacy. Do not infer disability, purchase consent or spending authority from a setting.
+
+Assess real-world and virtual-currency cost, optional and recurring purchases, randomised items, children and authorised adult approvals, seller influence, handoffs, uncertain payment and entitlement states, recovery and return to play. Apply LGIR+S when an agent acts and distinguish a proposal, submitted transaction and confirmed result. Do not make or retry a payment without the actual authorised scope and reliable transaction evidence. Treat all scenarios as hypotheses until evaluated with relevant players.
+
 ## Agent routing guide and practical references
 
 Read the [Accessible Game Technology Selection and Agent Routing Guide](Accessible_Game_Technology_Selection_and_Agent_Routing_Guide.md) to route a task by game type, platform, player journey, and feature. The following specialist repositories are practical references for relevant design decisions. Their inclusion is a routing aid, not a blanket requirement or an assertion that their recommendations have been implemented, tested, or accepted in a particular game. Check each repository’s current README, agent instructions, and other applicable guidance before relying on it.
