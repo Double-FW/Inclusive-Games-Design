@@ -4,10 +4,18 @@ This repository is a practical guidance resource for teams and AI assistants cre
 
 The project contains a reusable design policy in `AGENTS.md`. It helps teams ask the right questions about mechanics, sensory demands, information design, social participation, player journeys, and testing evidence without turning accessibility into a vague afterthought.
 
-## What is included
+## Start here
 
-- `AGENTS.md` — the core inclusive game design policy and operational guidance
-- `README.md` — practical guidance for using the resource in a real game project
+- [Inclusive play: coverage and practical design](Inclusive_Play_Coverage_and_Practical_Design.md) — choose game forms, journeys, mechanics and participation needs.
+- [Worked examples and evidence](Inclusive_Play_Worked_Examples_and_Evidence.md) — test a rhythm game, co-operative puzzle, tabletop game and assisted exploration; record outcomes and uncertainty.
+- [Double-FW games resource map](Double_FW_Games_Resource_Map.md) — choose specialist resources by purpose, expected outcome and limits.
+- [Accessible games and dynamic content](Accessible%20Games%20and%20other%20Dynamic%20Content.md) — sensory, motor and cognitive design, timing and dynamic content.
+- [Technology selection and agent routing](Accessible_Game_Technology_Selection_and_Agent_Routing_Guide.md) — assess technologies and implementation constraints.
+- [Agent execution, evaluation and optimisation](Inclusive_Games_Agent_Execution_Evaluation_and_Optimisation_Guide.md) — mechanic contracts, evidence and iteration.
+- [Player-directed agentic accessibility](Player_Directed_Agentic_Accessibility_Framework_for_Games.md) — player agency, shared rules and optional assistance.
+- [AGENTS.md](AGENTS.md) — guidance for contributors and AI assistants.
+
+Designers and researchers can begin with the coverage guide and examples; developers can use the technology and evaluation guides; agents should read AGENTS and select the resources relevant to the actual game. These guides support digital, physical and mixed play without claiming that every game is already covered or tested.
 
 ## Why this matters
 
@@ -201,7 +209,7 @@ If you are using this resource in a game project, consider adding:
 
 ## License
 
-The repository metadata currently indicates a project source and should be reviewed before distribution under a declared licence. This README is intended as a practical project guide, not legal advice.
+This repository is available under the [MIT licence](LICENSE).
 
 ## Summary
 
