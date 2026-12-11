@@ -49,6 +49,14 @@ A chatbot may answer questions, compare offers, prepare a basket or, if technica
 
 Identify sponsored recommendations, affiliate relationships, omitted suppliers and uncertain, stale or incomplete information. Do not invent accessibility support, availability, refunds, odds or an order confirmation. A conversational suggestion is not a purchase, and a player's request for information is not authorisation to spend. For detail use [Accessible Chatbots](https://github.com/Double-FW/Accessible-Chatbots/blob/main/LGIR_S_Design_Thinking_for_Accessible_Chat.md) and [agentic shopping](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/main/Agentic_Shopping_and_Delegation.md).
 
+## Purchase and account communications by email
+
+Use [Double FW's email accessibility guidance](https://github.com/Double-FW/Accessible-Email-Design/blob/main/Email_Accessibility.md) when a game, platform, store or chatbot journey sends email. Consider sign-in confirmation, verification and one-time codes, password reset, offers and game information, purchase receipts, virtual-currency or entitlement confirmation, parental approval requests, subscription renewal, delivery, refunds, cancellations and support. Identify who sends each message and what the player or authorised adult must do next.
+
+Keep the item, real-world price and material conditions, approval or transaction status, relevant deadline, next action and support route understandable in the actual delivered message. Preserve essential meaning in accessible HTML and any supplied plain-text version. Do not reveal a player's accessibility settings, diagnosis, credentials, one-time code or purchase details to an unauthorised person. Family and shared-account messages need particular care; an adult approval request is not confirmation that a purchase occurred.
+
+Test final messages in supported email clients and with relevant assistive technology. Follow the verification link, approval, receipt or support route through to the game, store, provider or chatbot, including expired or delayed messages and a usable way to recover. Respect player communication choices where supported, but do not assume a game or platform setting is available to an email client or external provider. Offer an appropriate supported alternative where email cannot be used. A prepared, queued, sent or delivered message does not prove an order, entitlement or player outcome.
+
 ## 3. Respect existing accessibility choices
 
 A player may have chosen platform, operating-system, game, controller or assistive-technology settings such as captions, text size, contrast, motion reduction, audio mix, nonvisual output, button remapping, timing or communication preferences. Settings may be local to a device or account, accessible to some applications but not others, and may change. A game setting does not automatically grant another service or agent the technical ability or permission to read it.

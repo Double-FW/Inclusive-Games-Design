@@ -18,6 +18,8 @@ The project contains a reusable design policy in `AGENTS.md`. It helps teams ask
 
 Designers and researchers can begin with the coverage guide and examples; developers can use the technology and evaluation guides; agents should read AGENTS and select the resources relevant to the actual game. These guides support digital, physical and mixed play without claiming that every game is already covered or tested.
 
+For account access, offers, purchase receipts, approvals and support emails, use [Accessible Email Design](https://github.com/Double-FW/Accessible-Email-Design/blob/main/Email_Accessibility.md) with the [game purchase guide](Inclusive_Game_Purchases_and_Agentic_Support.md#purchase-and-account-communications-by-email). Check the delivered message and its linked journey.
+
 ## Why this matters
 
 Good accessibility is not only a compliance task. It is a design problem about how players participate, understand, respond, recover, and belong. Many barriers in games are not inherent to the genre itself; they are created by poor pacing, unclear information, conflicting feedback, untested assumptions, or exclusionary defaults.
