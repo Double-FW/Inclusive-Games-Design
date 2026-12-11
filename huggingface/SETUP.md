@@ -68,7 +68,7 @@ This is the first authenticated check. Local tests use a fake destination and do
 
 The export has two views:
 
-- **documents**: complete copies of the five approved Markdown documents.
+- **documents**: complete copies of the approved Markdown documents listed in `huggingface/export-config.json`.
 - **knowledge_chunks**: exact source sections separated at first- or second-level headings outside fenced examples. Preambles, original metadata, parent heading paths, exceptions and subsections are preserved.
 
 The complete documents overlap with the sections. Do not concatenate the views blindly. Example prompts and examples inside source documents are illustrative, not actual game tests or player research. `train` is the dataset loading split name; this setup does not train a model or create a held-out evaluation benchmark.
@@ -79,7 +79,7 @@ Seven destination paths are managed: `README.md`, `LICENSE`, `documents.jsonl`, 
 
 ## Source licence notes
 
-The current root source LICENSE contains MIT with copyright (c) 2026 Double FW. AGENTS.md separately declares `NOASSERTION`, and the source README still asks for licence review. The package preserves and flags these inconsistencies in source metadata, provenance, the validation report and dataset card. It does not change your source licence or claim to settle the underlying rights. Review source notices before redistribution. A later licence change requires a coordinated metadata/checksum review rather than bypassing the check.
+The current root source LICENSE contains MIT with copyright (c) 2026 Double FW. The exporter preserves document-level licence declarations and flags the specific inconsistencies it detects. These limited checks do not settle the underlying rights. Review source notices before redistribution. A later licence change requires a coordinated metadata/checksum review rather than bypassing the check.
 
 ## Weekly updates and content changes
 
