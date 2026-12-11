@@ -70,6 +70,10 @@ For game or platform stores, in-game purchases and chatbot-led buying, use [Incl
 
 Assess real-world and virtual-currency cost, optional and recurring purchases, randomised items, children and authorised adult approvals, seller influence, handoffs, uncertain payment and entitlement states, recovery and return to play. Apply LGIR+S when an agent acts and distinguish a proposal, submitted transaction and confirmed result. Do not make or retry a payment without the actual authorised scope and reliable transaction evidence. Treat all scenarios as hypotheses until evaluated with relevant players.
 
+## Player account and purchase email
+
+When a game-store, in-game or chatbot purchase journey involves account access, one-time codes, password reset, offers, receipts, parental approval, entitlement, subscription, refund or support email, use [Double FW's email accessibility guidance](https://github.com/Double-FW/Accessible-Email-Design/blob/main/Email_Accessibility.md) and the [game purchase guide](Inclusive_Game_Purchases_and_Agentic_Support.md#purchase-and-account-communications-by-email). Verify the delivered message and linked journey in supported environments, preserve privacy and actual authority, and distinguish message state from purchase or entitlement state. Drafting or review does not authorise sending a message.
+
 ## Agent routing guide and practical references
 
 Read the [Accessible Game Technology Selection and Agent Routing Guide](Accessible_Game_Technology_Selection_and_Agent_Routing_Guide.md) to route a task by game type, platform, player journey, and feature. The following specialist repositories are practical references for relevant design decisions. Their inclusion is a routing aid, not a blanket requirement or an assertion that their recommendations have been implemented, tested, or accepted in a particular game. Check each repository’s current README, agent instructions, and other applicable guidance before relying on it.
