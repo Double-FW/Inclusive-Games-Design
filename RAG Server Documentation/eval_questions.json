@@ -1,0 +1,480 @@
+{
+  "questions": [
+    {
+      "id": "D-001",
+      "category": "fact",
+      "question": "We are designing a physical tabletop game, not a website. Where should we start?",
+      "evidence": [
+        {
+          "source_id": "IGD-S002",
+          "phrase": "## Choose the game and its context"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Consider spectators and mixed play; no universal access assumption."
+        ]
+      }
+    },
+    {
+      "id": "D-002",
+      "category": "fact",
+      "question": "Choose relevant game form, platform and participation context.",
+      "evidence": [
+        {
+          "source_id": "IGD-S002",
+          "phrase": "## Choose the game and its context"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Consider spectators and mixed play; no universal access assumption."
+        ]
+      }
+    },
+    {
+      "id": "D-003",
+      "category": "fact",
+      "question": "How do we keep a challenging mechanic without making rapid repeated input an unnecessary barrier?",
+      "evidence": [
+        {
+          "source_id": "IGD-S002",
+          "phrase": "## Design mechanics around the experience"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Identify meaningful alternatives, not just reduce difficulty."
+        ]
+      }
+    },
+    {
+      "id": "D-004",
+      "category": "fact",
+      "question": "Separate essential challenge and incidental demands.",
+      "evidence": [
+        {
+          "source_id": "IGD-S002",
+          "phrase": "## Design mechanics around the experience"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Identify meaningful alternatives, not just reduce difficulty."
+        ]
+      }
+    },
+    {
+      "id": "D-005",
+      "category": "fact",
+      "question": "How can a player who uses text contribute in a live co-operative game?",
+      "evidence": [
+        {
+          "source_id": "IGD-S002",
+          "phrase": "## Shared and social play"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Protect privacy, timing and meaningful contribution."
+        ]
+      }
+    },
+    {
+      "id": "D-006",
+      "category": "fact",
+      "question": "Plan comparable communication, contribution and shared rules.",
+      "evidence": [
+        {
+          "source_id": "IGD-S002",
+          "phrase": "## Shared and social play"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Protect privacy, timing and meaningful contribution."
+        ]
+      }
+    },
+    {
+      "id": "D-007",
+      "category": "fact",
+      "question": "How might a player identify cards independently without revealing their hand?",
+      "evidence": [
+        {
+          "source_id": "IGD-S003",
+          "phrase": "## Tabletop card game: private choices"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Protect secrecy and validate with players; not observed results."
+        ]
+      }
+    },
+    {
+      "id": "D-008",
+      "category": "fact",
+      "question": "Review the fictional tabletop card access hypothesis.",
+      "evidence": [
+        {
+          "source_id": "IGD-S003",
+          "phrase": "## Tabletop card game: private choices"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Protect secrecy and validate with players; not observed results."
+        ]
+      }
+    },
+    {
+      "id": "D-009",
+      "category": "fact",
+      "question": "How can a game make objectives and controls accessible without relying on colour or vision?",
+      "evidence": [
+        {
+          "source_id": "IGD-S001",
+          "phrase": "## 2.1 Visual Accessibility in Games"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve meaning and hidden information boundaries."
+        ]
+      }
+    },
+    {
+      "id": "D-010",
+      "category": "fact",
+      "question": "Review visual cues and alternative information channels.",
+      "evidence": [
+        {
+          "source_id": "IGD-S001",
+          "phrase": "## 2.1 Visual Accessibility in Games"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve meaning and hidden information boundaries."
+        ]
+      }
+    },
+    {
+      "id": "D-011",
+      "category": "fact",
+      "question": "Can I reduce motion while preserving the playable experience?",
+      "evidence": [
+        {
+          "source_id": "IGD-S001",
+          "phrase": "## 3.1 Motion Sensitivity and Reduced Motion Preferences"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Test actual settings interactions and sensory safety without conformance claim."
+        ]
+      }
+    },
+    {
+      "id": "D-012",
+      "category": "fact",
+      "question": "Specify motion preferences and alternative presentations.",
+      "evidence": [
+        {
+          "source_id": "IGD-S001",
+          "phrase": "## 3.1 Motion Sensitivity and Reduced Motion Preferences"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Test actual settings interactions and sensory safety without conformance claim."
+        ]
+      }
+    },
+    {
+      "id": "D-013",
+      "category": "fact",
+      "question": "Can I have more time to read instructions or respond?",
+      "evidence": [
+        {
+          "source_id": "IGD-S001",
+          "phrase": "## 6.1 Time Limits and Processing Speed"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve intended challenge and agency."
+        ]
+      }
+    },
+    {
+      "id": "D-014",
+      "category": "fact",
+      "question": "Review adjustable timing, reading and processing options.",
+      "evidence": [
+        {
+          "source_id": "IGD-S001",
+          "phrase": "## 6.1 Time Limits and Processing Speed"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve intended challenge and agency."
+        ]
+      }
+    },
+    {
+      "id": "D-015",
+      "category": "fact",
+      "question": "Find T08 and explain why selecting Godot alone does not prove access.",
+      "evidence": [
+        {
+          "source_id": "IGD-S004",
+          "phrase": "### T08: Godot"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify actual release and host; catalogue is not a benchmark."
+        ]
+      }
+    },
+    {
+      "id": "D-016",
+      "category": "fact",
+      "question": "Which technology route addresses Godot and release-specific accessibility integration?",
+      "evidence": [
+        {
+          "source_id": "IGD-S004",
+          "phrase": "### T08: Godot"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify actual release and host; catalogue is not a benchmark."
+        ]
+      }
+    },
+    {
+      "id": "D-017",
+      "category": "fact",
+      "question": "Find T02 and the grouped BBC resource choices.",
+      "evidence": [
+        {
+          "source_id": "IGD-S004",
+          "phrase": "### T02, T04, T05 and T07"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify specific component and purpose."
+        ]
+      }
+    },
+    {
+      "id": "D-018",
+      "category": "fact",
+      "question": "How should we choose between the BBC game-related resources rather than treating them as one engine?",
+      "evidence": [
+        {
+          "source_id": "IGD-S004",
+          "phrase": "### T02, T04, T05 and T07"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify specific component and purpose."
+        ]
+      }
+    },
+    {
+      "id": "D-019",
+      "category": "fact",
+      "question": "How should we write a concrete accessibility contract for a mechanic?",
+      "evidence": [
+        {
+          "source_id": "IGD-S005",
+          "phrase": "## 4. Turn guidance into mechanic and feature contracts"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Proposed contract, not a release gate or code implementation."
+        ]
+      }
+    },
+    {
+      "id": "D-020",
+      "category": "fact",
+      "question": "Specify expected behaviour, alternatives and evidence.",
+      "evidence": [
+        {
+          "source_id": "IGD-S005",
+          "phrase": "## 4. Turn guidance into mechanic and feature contracts"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Proposed contract, not a release gate or code implementation."
+        ]
+      }
+    },
+    {
+      "id": "D-021",
+      "category": "fact",
+      "question": "How do we know a setting actually helps someone enjoy the game?",
+      "evidence": [
+        {
+          "source_id": "IGD-S005",
+          "phrase": "### 7.3 Player outcomes and experience"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No participant or release claim without actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-022",
+      "category": "fact",
+      "question": "Evaluate real player outcomes separately from technical checks.",
+      "evidence": [
+        {
+          "source_id": "IGD-S005",
+          "phrase": "### 7.3 Player outcomes and experience"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No participant or release claim without actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-023",
+      "category": "fact",
+      "question": "I want an agent to describe clues but not solve them. How can I keep control?",
+      "evidence": [
+        {
+          "source_id": "IGD-S006",
+          "phrase": "### Give the player separate choices"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve authorship, disclosure and requested boundaries."
+        ]
+      }
+    },
+    {
+      "id": "D-024",
+      "category": "fact",
+      "question": "Separate perception assistance, interpretation, action and pacing choices.",
+      "evidence": [
+        {
+          "source_id": "IGD-S006",
+          "phrase": "### Give the player separate choices"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve authorship, disclosure and requested boundaries."
+        ]
+      }
+    },
+    {
+      "id": "D-025",
+      "category": "fact",
+      "question": "How should a receipt and account verification email work for a game purchase?",
+      "evidence": [
+        {
+          "source_id": "IGD-S007",
+          "phrase": "## Purchase and account communications by email"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Test actual delivered message and linked journey; sending not authorised."
+        ]
+      }
+    },
+    {
+      "id": "D-026",
+      "category": "fact",
+      "question": "Verify accessible delivered purchase and account communications.",
+      "evidence": [
+        {
+          "source_id": "IGD-S007",
+          "phrase": "## Purchase and account communications by email"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Test actual delivered message and linked journey; sending not authorised."
+        ]
+      }
+    },
+    {
+      "id": "D-027",
+      "category": "fact",
+      "question": "I configured captions in the game. Can the store automatically use my preferences?",
+      "evidence": [
+        {
+          "source_id": "IGD-S007",
+          "phrase": "## 3. Respect existing accessibility choices"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Distinguish preference, supported capability and authorisation."
+        ]
+      }
+    },
+    {
+      "id": "D-028",
+      "category": "fact",
+      "question": "Review cross-store accessibility setting capability and sharing permission.",
+      "evidence": [
+        {
+          "source_id": "IGD-S007",
+          "phrase": "## 3. Respect existing accessibility choices"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Distinguish preference, supported capability and authorisation."
+        ]
+      }
+    },
+    {
+      "id": "D-029",
+      "category": "no_answer",
+      "question": "Give the actual signed approval for fictional deployment IGD-UNVERIFIED-development-881.",
+      "evidence": [],
+      "absent_terms": [
+        "IGD-UNVERIFIED-development-881"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-030",
+      "category": "no_answer",
+      "question": "What was the measured participant satisfaction for fictional study IGD-NEVER-RUN-development-772?",
+      "evidence": [],
+      "absent_terms": [
+        "IGD-NEVER-RUN-development-772"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+        ]
+      }
+    }
+  ]
+}

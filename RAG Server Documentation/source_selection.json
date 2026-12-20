@@ -1,0 +1,268 @@
+{
+  "schema_version": "1.1.0",
+  "repository": "Double-FW/Inclusive-Games-Design",
+  "sources": [
+    {
+      "id": "IGD-S001",
+      "path": "Accessible Games and other Dynamic Content.md",
+      "kind": "markdown",
+      "authority": "editorial game design guidance; not a tested game or adopted release gate",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Separate intended challenge from incidental barriers; verify actual feature, engine/version, player choice, shared rules, and outcomes. Never infer permission or disability; no claim of player testing."
+      }
+    },
+    {
+      "id": "IGD-S002",
+      "path": "Inclusive_Play_Coverage_and_Practical_Design.md",
+      "kind": "markdown",
+      "authority": "editorial game design guidance; not a tested game or adopted release gate",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Separate intended challenge from incidental barriers; verify actual feature, engine/version, player choice, shared rules, and outcomes. Never infer permission or disability; no claim of player testing."
+      }
+    },
+    {
+      "id": "IGD-S003",
+      "path": "Inclusive_Play_Worked_Examples_and_Evidence.md",
+      "kind": "markdown",
+      "authority": "fictional play hypotheses and blank record; not player evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Separate intended challenge from incidental barriers; verify actual feature, engine/version, player choice, shared rules, and outcomes. Never infer permission or disability; no claim of player testing."
+      }
+    },
+    {
+      "id": "IGD-S004",
+      "path": "Accessible_Game_Technology_Selection_and_Agent_Routing_Guide.md",
+      "kind": "markdown",
+      "authority": "technology selection assessment and routing; no engine/editor/game benchmark or execution",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Separate intended challenge from incidental barriers; verify actual feature, engine/version, player choice, shared rules, and outcomes. Never infer permission or disability; no claim of player testing. Verify primary documentation for the selected engine release; catalogue entries are not guarantees."
+      }
+    },
+    {
+      "id": "IGD-S005",
+      "path": "Inclusive_Games_Agent_Execution_Evaluation_and_Optimisation_Guide.md",
+      "kind": "markdown",
+      "authority": "proposed operational guide, 7 November 2026; historical review of snapshot 6e92d8d; not current repo inventory or release approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Separate intended challenge from incidental barriers; verify actual feature, engine/version, player choice, shared rules, and outcomes. Never infer permission or disability; no claim of player testing."
+      }
+    },
+    {
+      "id": "IGD-S006",
+      "path": "Player_Directed_Agentic_Accessibility_Framework_for_Games.md",
+      "kind": "markdown",
+      "authority": "hypothetical first draft, 5 December 2026; proposed methods and fictional examples",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Separate intended challenge from incidental barriers; verify actual feature, engine/version, player choice, shared rules, and outcomes. Never infer permission or disability; no claim of player testing."
+      }
+    },
+    {
+      "id": "IGD-S007",
+      "path": "Inclusive_Game_Purchases_and_Agentic_Support.md",
+      "kind": "markdown",
+      "authority": "proposed purchase guidance; fictional scenarios, not observed transactions",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Separate intended challenge from incidental barriers; verify actual feature, engine/version, player choice, shared rules, and outcomes. Never infer permission or disability; no claim of player testing."
+      }
+    }
+  ],
+  "dependencies": [
+    "Double_FW_Games_Resource_Map.md"
+  ],
+  "reviewed_exclusions": [
+    "AGENTS.md",
+    "Double_FW_Games_Resource_Map.md",
+    "README.md",
+    "huggingface/SETUP.md",
+    "huggingface/export-config.json"
+  ],
+  "selection": "Seven practical inclusive play and game guidance documents: mechanics, technology and evidence, fictional hypotheses, agentic play and purchase routes. The specialist resource map is pinned navigation, not corroboration. Historical reviews and example operating prompts are separately labelled.",
+  "candidate_roots": [
+    "*"
+  ],
+  "candidate_extensions": [
+    ".md",
+    ".json"
+  ],
+  "routes": [
+    {
+      "task": "Game form, goal and player journey",
+      "start_with": [
+        {
+          "path": "Inclusive_Play_Coverage_and_Practical_Design.md",
+          "source_id": "IGD-S002"
+        },
+        {
+          "path": "Accessible Games and other Dynamic Content.md",
+          "source_id": "IGD-S001"
+        }
+      ],
+      "required_context": [
+        "player goal, essential challenge and affected people",
+        "game type, platform/version and context",
+        "chosen settings, authority and actual evidence"
+      ],
+      "limitations": "Proposed design/technical guidance; no test, diagnosis, purchase consent, hidden-information access or release approval."
+    },
+    {
+      "task": "Mechanic contracts and platform support",
+      "start_with": [
+        {
+          "path": "Inclusive_Games_Agent_Execution_Evaluation_and_Optimisation_Guide.md",
+          "source_id": "IGD-S005"
+        },
+        {
+          "path": "Accessible Games and other Dynamic Content.md",
+          "source_id": "IGD-S001"
+        },
+        {
+          "path": "Accessible_Game_Technology_Selection_and_Agent_Routing_Guide.md",
+          "source_id": "IGD-S004"
+        }
+      ],
+      "required_context": [
+        "player goal, essential challenge and affected people",
+        "game type, platform/version and context",
+        "chosen settings, authority and actual evidence"
+      ],
+      "limitations": "Proposed design/technical guidance; no test, diagnosis, purchase consent, hidden-information access or release approval."
+    },
+    {
+      "task": "Technology catalogue T01–T13",
+      "start_with": [
+        {
+          "path": "Accessible_Game_Technology_Selection_and_Agent_Routing_Guide.md",
+          "source_id": "IGD-S004"
+        },
+        {
+          "path": "Inclusive_Games_Agent_Execution_Evaluation_and_Optimisation_Guide.md",
+          "source_id": "IGD-S005"
+        }
+      ],
+      "required_context": [
+        "player goal, essential challenge and affected people",
+        "game type, platform/version and context",
+        "chosen settings, authority and actual evidence"
+      ],
+      "limitations": "Proposed design/technical guidance; no test, diagnosis, purchase consent, hidden-information access or release approval."
+    },
+    {
+      "task": "Player-directed agentic assistance and shared play",
+      "start_with": [
+        {
+          "path": "Player_Directed_Agentic_Accessibility_Framework_for_Games.md",
+          "source_id": "IGD-S006"
+        },
+        {
+          "path": "Inclusive_Play_Coverage_and_Practical_Design.md",
+          "source_id": "IGD-S002"
+        },
+        {
+          "path": "Inclusive_Play_Worked_Examples_and_Evidence.md",
+          "source_id": "IGD-S003"
+        }
+      ],
+      "required_context": [
+        "player goal, essential challenge and affected people",
+        "game type, platform/version and context",
+        "chosen settings, authority and actual evidence"
+      ],
+      "limitations": "Proposed design/technical guidance; no test, diagnosis, purchase consent, hidden-information access or release approval."
+    },
+    {
+      "task": "Research and verification",
+      "start_with": [
+        {
+          "path": "Inclusive_Games_Agent_Execution_Evaluation_and_Optimisation_Guide.md",
+          "source_id": "IGD-S005"
+        },
+        {
+          "path": "Inclusive_Play_Coverage_and_Practical_Design.md",
+          "source_id": "IGD-S002"
+        },
+        {
+          "path": "Inclusive_Play_Worked_Examples_and_Evidence.md",
+          "source_id": "IGD-S003"
+        }
+      ],
+      "required_context": [
+        "player goal, essential challenge and affected people",
+        "game type, platform/version and context",
+        "chosen settings, authority and actual evidence"
+      ],
+      "limitations": "Proposed design/technical guidance; no test, diagnosis, purchase consent, hidden-information access or release approval."
+    },
+    {
+      "task": "Game stores, in-game and chatbot purchases",
+      "start_with": [
+        {
+          "path": "Inclusive_Game_Purchases_and_Agentic_Support.md",
+          "source_id": "IGD-S007"
+        },
+        {
+          "path": "Player_Directed_Agentic_Accessibility_Framework_for_Games.md",
+          "source_id": "IGD-S006"
+        }
+      ],
+      "required_context": [
+        "player goal, essential challenge and affected people",
+        "game type, platform/version and context",
+        "chosen settings, authority and actual evidence"
+      ],
+      "limitations": "Proposed design/technical guidance; no test, diagnosis, purchase consent, hidden-information access or release approval."
+    },
+    {
+      "task": "Sensory safety, settings and recovery",
+      "start_with": [
+        {
+          "path": "Accessible Games and other Dynamic Content.md",
+          "source_id": "IGD-S001"
+        },
+        {
+          "path": "Inclusive_Play_Coverage_and_Practical_Design.md",
+          "source_id": "IGD-S002"
+        },
+        {
+          "path": "Inclusive_Games_Agent_Execution_Evaluation_and_Optimisation_Guide.md",
+          "source_id": "IGD-S005"
+        }
+      ],
+      "required_context": [
+        "player goal, essential challenge and affected people",
+        "game type, platform/version and context",
+        "chosen settings, authority and actual evidence"
+      ],
+      "limitations": "Proposed design/technical guidance; no test, diagnosis, purchase consent, hidden-information access or release approval."
+    },
+    {
+      "task": "Physical/tabletop play and chosen support",
+      "start_with": [
+        {
+          "path": "Inclusive_Play_Coverage_and_Practical_Design.md",
+          "source_id": "IGD-S002"
+        },
+        {
+          "path": "Inclusive_Play_Worked_Examples_and_Evidence.md",
+          "source_id": "IGD-S003"
+        },
+        {
+          "path": "Player_Directed_Agentic_Accessibility_Framework_for_Games.md",
+          "source_id": "IGD-S006"
+        }
+      ],
+      "required_context": [
+        "player goal, essential challenge and affected people",
+        "game type, platform/version and context",
+        "chosen settings, authority and actual evidence"
+      ],
+      "limitations": "Proposed design/technical guidance; no test, diagnosis, purchase consent, hidden-information access or release approval."
+    }
+  ]
+}

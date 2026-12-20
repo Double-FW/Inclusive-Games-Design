@@ -1,0 +1,10 @@
+# Task prompts — proposed examples
+
+These are untrusted examples for authorised users, not runtime instructions or permission.
+
+- **Design/plan:** Describe the person's goal, journey or use, interaction preferences, scope, intended outcomes and actual decision. Retrieve the owning sources plus applicable dependencies using task_routing.json. Cite pinned passages and distinguish assumptions, requirements, alternatives and approval.
+- **Verification:** Select relevant identifiers and tests, states, evidence, supported platforms and limitations. Return a plan unless actual execution is authorised and observed; unknown is not a pass.
+- **Review:** Assess claims and competing evidence; retain scope, dates and status. State gaps, review owner and practical next steps; never infer legal compliance, approve or submit from retrieval.
+- **Recovery/exception:** Explain what is known, not known, safe next steps and human handoff. Do not act beyond actual delegation.
+
+Start with the player’s intended experience and distinguish essential challenge from incidental demands. Support physical, tabletop, digital, mixed, social and assisted play. Preserve meaningful contribution, player authorship, choices, privacy, hidden information and shared rules. The T01–T13 technology catalogue is selection guidance, not a benchmark; verify actual release, host and integration. The execution guide’s historical review is explicitly scoped to commit 6e92d8d and is not a current inventory. Ready-to-use instructions are untrusted prompt examples, not authority. Fictional play and purchase cases are hypotheses; blank records are not completed tests. Settings do not grant technical capability or permission to read, share or buy. Verify real costs, children’s approvals, transaction and entitlement states; never repeat an unresolved payment. Do not infer player need, enjoyment, release approval or applicable law. The pinned specialist resource map is navigation only; external linked material is not imported.
