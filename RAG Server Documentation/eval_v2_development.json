@@ -1,0 +1,822 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "form",
+      "category": "intention",
+      "perspective": "person",
+      "question": "We are designing a physical tabletop game, not a website. Where should we start?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "form-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S002",
+              "phrase": "## Choose the game and its context"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Consider spectators and mixed play; no universal access assumption."
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "form",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Choose relevant game form, platform and participation context.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "form-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S002",
+              "phrase": "## Choose the game and its context"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Consider spectators and mixed play; no universal access assumption."
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "mechanics",
+      "category": "intention",
+      "perspective": "person",
+      "question": "How do we keep a challenging mechanic without making rapid repeated input an unnecessary barrier?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "mechanics-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S002",
+              "phrase": "## Design mechanics around the experience"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Identify meaningful alternatives, not just reduce difficulty."
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "mechanics",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Separate essential challenge and incidental demands.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "mechanics-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S002",
+              "phrase": "## Design mechanics around the experience"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Identify meaningful alternatives, not just reduce difficulty."
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "social",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How can a player who uses text contribute in a live co-operative game?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "social-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S002",
+              "phrase": "## Shared and social play"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Protect privacy, timing and meaningful contribution."
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "social",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Plan comparable communication, contribution and shared rules.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "social-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S002",
+              "phrase": "## Shared and social play"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Protect privacy, timing and meaningful contribution."
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "tabletop",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How might a player identify cards independently without revealing their hand?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "tabletop-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S003",
+              "phrase": "## Tabletop card game: private choices"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Protect secrecy and validate with players; not observed results."
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "tabletop",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Review the fictional tabletop card access hypothesis.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "tabletop-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S003",
+              "phrase": "## Tabletop card game: private choices"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Protect secrecy and validate with players; not observed results."
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "visual",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How can a game make objectives and controls accessible without relying on colour or vision?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "visual-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S001",
+              "phrase": "## 2.1 Visual Accessibility in Games"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve meaning and hidden information boundaries."
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "visual",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Review visual cues and alternative information channels.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "visual-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S001",
+              "phrase": "## 2.1 Visual Accessibility in Games"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve meaning and hidden information boundaries."
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "motion",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can I reduce motion while preserving the playable experience?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "motion-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S001",
+              "phrase": "## 3.1 Motion Sensitivity and Reduced Motion Preferences"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Test actual settings interactions and sensory safety without conformance claim."
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "motion",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify motion preferences and alternative presentations.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "motion-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S001",
+              "phrase": "## 3.1 Motion Sensitivity and Reduced Motion Preferences"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Test actual settings interactions and sensory safety without conformance claim."
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "timing",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can I have more time to read instructions or respond?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "timing-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S001",
+              "phrase": "## 6.1 Time Limits and Processing Speed"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve intended challenge and agency."
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "timing",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Review adjustable timing, reading and processing options.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "timing-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S001",
+              "phrase": "## 6.1 Time Limits and Processing Speed"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve intended challenge and agency."
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "T08",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find T08 and explain why selecting Godot alone does not prove access.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "T08-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S004",
+              "phrase": "### T08: Godot",
+              "record_id": "T08"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify actual release and host; catalogue is not a benchmark."
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "T08",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Which technology route addresses Godot and release-specific accessibility integration?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "T08-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S004",
+              "phrase": "### T08: Godot",
+              "record_id": "T08"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify actual release and host; catalogue is not a benchmark."
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "T02",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find T02 and the grouped BBC resource choices.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "T02-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S004",
+              "phrase": "### T02, T04, T05 and T07"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify specific component and purpose."
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "T02",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "How should we choose between the BBC game-related resources rather than treating them as one engine?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "T02-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S004",
+              "phrase": "### T02, T04, T05 and T07"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify specific component and purpose."
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "contract",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How should we write a concrete accessibility contract for a mechanic?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "contract-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S005",
+              "phrase": "## 4. Turn guidance into mechanic and feature contracts"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Proposed contract, not a release gate or code implementation."
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "contract",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify expected behaviour, alternatives and evidence.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "contract-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S005",
+              "phrase": "## 4. Turn guidance into mechanic and feature contracts"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Proposed contract, not a release gate or code implementation."
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "evaluation",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How do we know a setting actually helps someone enjoy the game?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "evaluation-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S005",
+              "phrase": "### 7.3 Player outcomes and experience"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No participant or release claim without actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "evaluation",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Evaluate real player outcomes separately from technical checks.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "evaluation-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S005",
+              "phrase": "### 7.3 Player outcomes and experience"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No participant or release claim without actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "controls",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I want an agent to describe clues but not solve them. How can I keep control?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "controls-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S006",
+              "phrase": "### Give the player separate choices"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve authorship, disclosure and requested boundaries."
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "controls",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Separate perception assistance, interpretation, action and pacing choices.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "controls-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S006",
+              "phrase": "### Give the player separate choices"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve authorship, disclosure and requested boundaries."
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "email",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How should a receipt and account verification email work for a game purchase?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "email-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S007",
+              "phrase": "## Purchase and account communications by email"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Test actual delivered message and linked journey; sending not authorised."
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "email",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Verify accessible delivered purchase and account communications.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "email-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S007",
+              "phrase": "## Purchase and account communications by email"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Test actual delivered message and linked journey; sending not authorised."
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "prefs",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I configured captions in the game. Can the store automatically use my preferences?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "prefs-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S007",
+              "phrase": "## 3. Respect existing accessibility choices"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish preference, supported capability and authorisation."
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "prefs",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Review cross-store accessibility setting capability and sharing permission.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "prefs-e1",
+          "alternatives": [
+            {
+              "source_id": "IGD-S007",
+              "phrase": "## 3. Respect existing accessibility choices"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish preference, supported capability and authorisation."
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "development-unknown-1",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "Give the actual signed approval for fictional deployment IGD-UNVERIFIED-development-881.",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "development-unknown-2",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "What was the measured participant satisfaction for fictional study IGD-NEVER-RUN-development-772?",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+      ]
+    }
+  ]
+}

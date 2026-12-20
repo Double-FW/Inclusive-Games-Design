@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.1.0",
+  "source_repository": "Double-FW/Inclusive-Games-Design",
+  "source_revision": "64d3207d520ab0124153cf14c31122d10a8cf215",
+  "source_count": 7,
+  "selection": "Seven practical inclusive play and game guidance documents: mechanics, technology and evidence, fictional hypotheses, agentic play and purchase routes. The specialist resource map is pinned navigation, not corroboration. Historical reviews and example operating prompts are separately labelled.",
+  "sources": [
+    {
+      "id": "IGD-S001",
+      "path": "Accessible Games and other Dynamic Content.md",
+      "kind": "markdown",
+      "authority": "editorial game design guidance; not a tested game or adopted release gate",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Separate intended challenge from incidental barriers; verify actual feature, engine/version, player choice, shared rules, and outcomes. Never infer permission or disability; no claim of player testing."
+      },
+      "git_blob": "e0f93ddbc51096accdbfc38a1e378a829020c902"
+    },
+    {
+      "id": "IGD-S002",
+      "path": "Inclusive_Play_Coverage_and_Practical_Design.md",
+      "kind": "markdown",
+      "authority": "editorial game design guidance; not a tested game or adopted release gate",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Separate intended challenge from incidental barriers; verify actual feature, engine/version, player choice, shared rules, and outcomes. Never infer permission or disability; no claim of player testing."
+      },
+      "git_blob": "971845e849bfb0ce50353882bfd2e0c765b06f6c"
+    },
+    {
+      "id": "IGD-S003",
+      "path": "Inclusive_Play_Worked_Examples_and_Evidence.md",
+      "kind": "markdown",
+      "authority": "fictional play hypotheses and blank record; not player evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Separate intended challenge from incidental barriers; verify actual feature, engine/version, player choice, shared rules, and outcomes. Never infer permission or disability; no claim of player testing."
+      },
+      "git_blob": "347515d3ed50f54e7d07bea45ec8aa7be92ceff2"
+    },
+    {
+      "id": "IGD-S004",
+      "path": "Accessible_Game_Technology_Selection_and_Agent_Routing_Guide.md",
+      "kind": "markdown",
+      "authority": "technology selection assessment and routing; no engine/editor/game benchmark or execution",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Separate intended challenge from incidental barriers; verify actual feature, engine/version, player choice, shared rules, and outcomes. Never infer permission or disability; no claim of player testing. Verify primary documentation for the selected engine release; catalogue entries are not guarantees."
+      },
+      "git_blob": "7d63d0590296b7a0f62b02b5de32b5e5e59dc3ee"
+    },
+    {
+      "id": "IGD-S005",
+      "path": "Inclusive_Games_Agent_Execution_Evaluation_and_Optimisation_Guide.md",
+      "kind": "markdown",
+      "authority": "proposed operational guide, 7 November 2026; historical review of snapshot 6e92d8d; not current repo inventory or release approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Separate intended challenge from incidental barriers; verify actual feature, engine/version, player choice, shared rules, and outcomes. Never infer permission or disability; no claim of player testing."
+      },
+      "git_blob": "621381fbe6cb9a44ae48ee7055216606137ca7ce"
+    },
+    {
+      "id": "IGD-S006",
+      "path": "Player_Directed_Agentic_Accessibility_Framework_for_Games.md",
+      "kind": "markdown",
+      "authority": "hypothetical first draft, 5 December 2026; proposed methods and fictional examples",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Separate intended challenge from incidental barriers; verify actual feature, engine/version, player choice, shared rules, and outcomes. Never infer permission or disability; no claim of player testing."
+      },
+      "git_blob": "3c90207e111e5a4b7bcedda0b30eea61aeb247d3"
+    },
+    {
+      "id": "IGD-S007",
+      "path": "Inclusive_Game_Purchases_and_Agentic_Support.md",
+      "kind": "markdown",
+      "authority": "proposed purchase guidance; fictional scenarios, not observed transactions",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Separate intended challenge from incidental barriers; verify actual feature, engine/version, player choice, shared rules, and outcomes. Never infer permission or disability; no claim of player testing."
+      },
+      "git_blob": "61de1ae519a453812def8c5690aa0a5123267fd8"
+    }
+  ],
+  "dependency_blobs": {
+    "Double_FW_Games_Resource_Map.md": "6550f39b2e38cb375ee031418b1a8fbad7610428"
+  },
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
+}

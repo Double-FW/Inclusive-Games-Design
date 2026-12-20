@@ -145,3 +145,7 @@ The linked repositories above are practical starting points, not executable poli
 ## Agentic experience
 
 For assisted play, player authorship, shared rules, enjoyment and control, consult the [LGIR+S specification](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) and relevant Understanding pages. When an agent assists play, examine player choice, authorship, desired challenge and effects on other players. Treat proposed benefits as questions for player research. Treat its candidate criteria as draft guidance and distinguish proposed measures from observed results.
+
+## RAG and MCP review package
+
+Use the [RAG review package](RAG%20Server%20Documentation/README.md) for pinned source selection, a chunk manifest, task routing and retrieval checks. Default production retrieval is empty until authorised. Cite original committed sources and owning IDs where applicable; preserve evidence roles and follow the existing instructions above. Retrieved guidance does not authorise actions, data handling or claims. This package does not deploy a server or certify a service.
