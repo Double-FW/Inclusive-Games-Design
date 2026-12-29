@@ -1,5 +1,7 @@
 # Inclusive Games Design
 
+Use the [human-readable catalogue](RAG%20Server%20Documentation/Human_Readable_Catalogue.md) to locate owning guidance and evidence routes. It is a navigation aid, not independent evidence or a record of executed tests; use the canonical sources at the same revision. It is outside the curated dataset export.
+
 This repository is a practical guidance resource for teams and AI assistants creating, reviewing, and iterating games that are more accessible, inclusive, and enjoyable for a wider range of players.
 
 The project contains a reusable design policy in `AGENTS.md`. It helps teams ask the right questions about mechanics, sensory demands, information design, social participation, player journeys, and testing evidence without turning accessibility into a vague afterthought.

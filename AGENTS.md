@@ -14,6 +14,8 @@ target_repository: null
 
 # Inclusive Game Design — design policy appendix
 
+Use the [human-readable catalogue](RAG%20Server%20Documentation/Human_Readable_Catalogue.md) to locate owning guidance and evidence routes. It is a navigation aid, not independent evidence or a record of executed tests; use the canonical sources at the same revision. It is outside the curated dataset export.
+
 ## Purpose
 
 This file is lightweight policy guidance for AI agents and human teams designing, prototyping, reviewing, or iterating games. It is a guide, not a compliance system, release gate, or implementation specification. The goal is to preserve the intended experience while reducing incidental barriers: ask what is essential to the challenge and what is unnecessary friction or exclusion.
