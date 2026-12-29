@@ -25,3 +25,6 @@ jobs:
           python eval_retrieval.py --questions eval_holdback.json --validate --run
           python eval_v2.py --check-floor
           python -m unittest discover -s tests
+
+      - name: Check human-readable catalogue drift
+        run: python3 "RAG Server Documentation/build_human_catalogue.py" --check
